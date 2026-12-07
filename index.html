@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Simurgh Falcon — Crypto Ledger</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>◈ simurgh falcon — crypto ledger</h1><nav class="lang"><button data-lang="en" class="on">EN</button><button data-lang="de">DE</button></nav></header>
+<main><aside class="panel">
+<section><h2 data-i="add">Add holding</h2>
+<label><span data-i="coin">Coin</span><select id="coin"></select></label>
+<label><span data-i="amount">Amount</span><input type="number" id="amount" min="0" step="any" value="1"></label>
+<label><span data-i="buy">Buy price ($)</span><input type="number" id="buy" min="0" step="any" value="0"></label>
+<div class="btncol"><button id="add" class="primary" data-i="add">+ Add</button>
+<button id="refresh" data-i="refresh">⟳ Prices</button>
+<button id="clear" data-i="clear">✕ Clear all</button></div></section>
+<section class="stats"><span data-i="total">Total value</span> <b id="total">$0</b></section>
+<div class="note" data-i="disc">Prices via CoinGecko — demo portfolio, not financial advice.</div>
+</aside><div class="stage"><canvas id="cv"></canvas><div id="rows" class="rows"></div></div></main>
+<script src="app.js"></script></body></html>
