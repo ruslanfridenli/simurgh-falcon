@@ -96,3 +96,4 @@
 - patch 81 — simurgh falcon — crypto ledger
 - patch 82 — simurgh falcon — crypto ledger
 - patch 83 — simurgh falcon — crypto ledger
+- patch 84 — simurgh falcon — crypto ledger
