@@ -118,3 +118,4 @@
 - patch 103 — simurgh falcon — crypto ledger
 - patch 104 — simurgh falcon — crypto ledger
 - patch 105 — simurgh falcon — crypto ledger
+- patch 106 — simurgh falcon — crypto ledger
