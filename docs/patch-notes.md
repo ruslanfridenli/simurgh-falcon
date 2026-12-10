@@ -222,3 +222,4 @@
 - patch 63 — simurgh falcon — crypto ledger
 - patch 64 — simurgh falcon — crypto ledger
 - patch 65 — simurgh falcon — crypto ledger
+- patch 66 — simurgh falcon — crypto ledger
