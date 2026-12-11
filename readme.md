@@ -1,6 +1,6 @@
-# Simurgh Falcon — Crypto Ledger
+# simurgh falcon — crypto ledger
 
-A crypto portfolio tracker: add coin holdings with buy prices, live prices from CoinGecko, allocation donut chart and per-asset PnL percentages. Data persists in localStorage.
+a crypto portfolio tracker: add coin holdings with buy prices, live prices from coingecko, allocation donut chart and per-asset pnl percentages. data persists in localstorage.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A crypto portfolio tracker: add coin holdings with buy prices, live prices from 
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/simurgh-falcon/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/simurgh-falcon/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A crypto portfolio tracker: add coin holdings with buy prices, live prices from 
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Live prices for 10 major coins via CoinGecko
-- Canvas allocation donut chart
-- Per-asset profit/loss vs buy price
-- Add/remove holdings, persisted locally
-- One-click price refresh
-- English/German interface
+- live prices for 10 major coins via coingecko
+- canvas allocation donut chart
+- per-asset profit/loss vs buy price
+- add/remove holdings, persisted locally
+- one-click price refresh
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/simurgh-falcon.git
@@ -40,26 +40,26 @@ cd simurgh-falcon
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Simurgh Falcon — Krypto-Ledger
+### simurgh falcon — krypto-ledger
 
-Ein Krypto-Portfolio-Tracker: Coin-Positionen mit Kaufpreisen hinzufügen, Live-Preise von CoinGecko, Allocations-Diagramm und PnL pro Asset. Daten bleiben in localStorage.
+ein krypto-portfolio-tracker: coin-positionen mit kaufpreisen hinzufügen, live-preise von coingecko, allocations-diagramm und pnl pro asset. daten bleiben in localstorage.
 
-### Funktionen
+### funktionen
 
-- Live-Preise für 10 große Coins via CoinGecko
-- Canvas-Allocations-Diagramm
-- Gewinn/Verlust pro Asset zum Kaufpreis
-- Positionen hinzufügen/löschen, lokal gespeichert
-- Preise per Klick aktualisieren
-- Englische/deutsche Oberfläche
+- live-preise für 10 große coins via coingecko
+- canvas-allocations-diagramm
+- gewinn/verlust pro asset zum kaufpreis
+- positionen hinzufügen/löschen, lokal gespeichert
+- preise per klick aktualisieren
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/simurgh-falcon.git
@@ -67,18 +67,14 @@ cd simurgh-falcon
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
